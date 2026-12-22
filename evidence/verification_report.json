@@ -1,0 +1,124 @@
+{
+  "title": "Closing Dolev-Yao Soundness, Grammar, and Claim-Coverage Gaps in LLM-Assisted Scyther Protocol Verification",
+  "target_study": "Peng, Zhou, Xiong, & Malik, Scientific Reports (Accepted 1 Dec 2026), doi:10.1038/s41598-026-83339-z",
+  "harness_1_sympy_zero_residual_proofs": {
+    "knot_quadrature_uniform_residual": "0",
+    "knot_quadrature_quartic_residual": "0",
+    "knot_quadrature_high_end_residual": "0",
+    "knot_quadrature_shannon_residual": "0",
+    "k3_clone_amplification_residual": "0",
+    "kloster_jensen_brier_residual": "0",
+    "collision_unbiased_expectation_residual": "0",
+    "collision_uniform_variance_residual": "0",
+    "cluster_bandpass_vendi_residual": "0",
+    "top16_sharpness_width_n100001": 0.0,
+    "shannon_inversion_ratio_n100001": 4.2572
+  },
+  "harness_2_grammar_and_rewriter_repairs": {
+    "bug1_eq18_accepts_kBS": true,
+    "bug1_eq18_accepts_yahalom_Kab": false,
+    "bug1_eq18_accepts_andrew_Kab": false,
+    "repair1_kinded_accepts_yahalom_Kab": true,
+    "repair1_kinded_accepts_andrew_Kab": true,
+    "repair1_kinded_rejects_nonce_as_key": true,
+    "repair2_def_use_role_projection_verified": true,
+    "repair3_canonical_recv_sender_receiver_polarity": true
+  },
+  "harness_3_dolev_yao_soundness_counterexamples": {
+    "trap_3a_default_iii_false_ok": true,
+    "trap_3a_conservative_dy_attack_found": true,
+    "trap_3b_default_ii_false_ok": true,
+    "trap_3b_replay_dy_attack_found": true,
+    "trap_3c_free_algebra_exp_false_ok": true,
+    "trap_3c_abelian_dh_mitm_attack_found": true,
+    "bicameral_gate_blocks_free_exp": "ROUTE_EQUATIONAL_PROVER: 'exp' requires equational unification (Tamarin/ProVerif); lowering to uninterpreted SPDL `const f: Function;` is unsound."
+  },
+  "harness_4_table2_and_evaluation_audit": {
+    "per_model_summary": {
+      "Grok": {
+        "peng_mean_em": 98.23,
+        "mao_mean_em": 93.185,
+        "peng_beats_mao_on_mean": true,
+        "peng_min_em": 92.9,
+        "mao_min_em": 82.1,
+        "wins": 12,
+        "ties": 4,
+        "losses": 4,
+        "strict_wins_at_100pct": 4
+      },
+      "DeepSeek": {
+        "peng_mean_em": 93.295,
+        "mao_mean_em": 93.57,
+        "peng_beats_mao_on_mean": false,
+        "peng_min_em": 75.6,
+        "mao_min_em": 85.2,
+        "wins": 12,
+        "ties": 0,
+        "losses": 8,
+        "strict_wins_at_100pct": 3
+      },
+      "GPT": {
+        "peng_mean_em": 94.225,
+        "mao_mean_em": 94.32,
+        "peng_beats_mao_on_mean": false,
+        "peng_min_em": 84.6,
+        "mao_min_em": 84.9,
+        "wins": 9,
+        "ties": 3,
+        "losses": 8,
+        "strict_wins_at_100pct": 4
+      },
+      "GLM": {
+        "peng_mean_em": 96.315,
+        "mao_mean_em": 93.92,
+        "peng_beats_mao_on_mean": true,
+        "peng_min_em": 89.5,
+        "mao_min_em": 87.8,
+        "wins": 13,
+        "ties": 2,
+        "losses": 5,
+        "strict_wins_at_100pct": 7
+      }
+    },
+    "ccitt509_ban3_table2_vs_p23_ablation_drift_pp": {
+      "DeepSeek_table2": 90.2,
+      "DeepSeek_p23_text": 95.0,
+      "drift_pp": 4.8
+    },
+    "andrew_rpc_missing_claim_paradox": {
+      "peng_em_score": 1.0,
+      "scyther_verdict_when_omitted": "OK (0 attacks, masking 2 real authentication failures)",
+      "dual_homomorphism": {
+        "event_precision": 1.0,
+        "event_recall": 1.0,
+        "event_f1": 1.0,
+        "claim_precision": 1.0,
+        "claim_recall": 0.1667,
+        "claim_f1": 0.2857,
+        "omitted_claim_gap": 5,
+        "incomplete_claims_fault": true
+      },
+      "counterfactual_unmodeled_clauses": [
+        "initiator_synchronization",
+        "initiator_non_injective_agreement"
+      ]
+    },
+    "sibling_exemplar_leakage": {
+      "four_member_family_per_run_pct": 29.82,
+      "four_member_family_across_5_grok_runs_pct": 82.98,
+      "two_member_family_per_run_pct": 10.53,
+      "expected_contaminated_protocols_per_20_sweep": 2.6
+    },
+    "cross_family_referee_envelope": {
+      "mean_em_pct": 99.12,
+      "worst_protocol_floor_pct": 94.6,
+      "floor_lift_over_deepseek_min_pp": 19.0,
+      "protocols_at_100pct": 13
+    },
+    "shapiro_bisection_max_queries": {
+      "ccitt509_1_17_lines": 5,
+      "woolam_44_lines": 6
+    }
+  },
+  "report_sha384": "7996d124a612431b92def41eeac1174944a99de77f73ef313af194ec23435e7f8728885f92ad788c3f5640e79a60b060"
+}
